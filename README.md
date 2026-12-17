@@ -4,7 +4,7 @@
 
 **Tracks the ball's path and speed, and names the shot from the batter's body movement.** One ordinary video, no sensors.
 
-<img src="assets/demo.gif" width="380" alt="Ball path, speed and shot name drawn over a batter in the nets">
+<img src="assets/demo.gif" width="380" alt="Body pose and shot name drawn over TV clips of professional matches">
 
 [Watch the full video](https://github.com/shafaymirza/CricketShotAnalyzer/releases/download/v1.0/CricketShotAnalyzer_demo.mp4)
 
@@ -97,12 +97,11 @@ python tools/train_shots.py data/poses weights      # about an hour on a laptop 
 
 ## Credits
 
-- **CricShot** clips from [Kaggle](https://www.kaggle.com/datasets/y231188pathak/cricshot), listed there as MIT. Only the body poses were used, and no clip is included here
+- **CricShot** clips from [Kaggle](https://www.kaggle.com/datasets/y231188pathak/cricshot), listed there as MIT. Only the body poses were used for training. The demo video shows some of its test clips, which the model never saw in training
 - **New Ball Tracking** on [Roboflow Universe](https://universe.roboflow.com/cricket-ball-tracking-dataset/new-ball-tracking/dataset/1), CC BY 4.0
 - **Cricket** by Mayur on [Roboflow Universe](https://universe.roboflow.com/mayur-vfrav/cricket-3syfj/dataset/1), CC BY 4.0
 - **YOLO11** by [Ultralytics](https://github.com/ultralytics/ultralytics), AGPL-3.0
 - **Barlow Condensed** font, SIL Open Font License
-- Demo clips are free stock footage, with the batter's face blurred. Music: Mixkit, free license
 
 ## License
 
