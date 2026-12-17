@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cricket-shot-analyzer"
+version = "1.0.0"
+description = "Tracks the cricket ball's path and speed and recognises shots from body pose"
+authors = [{ name = "Shafay Mirza" }]
+license = "AGPL-3.0-only"
+requires-python = ">=3.10"
+dependencies = ["ultralytics>=8.3", "opencv-python", "numpy", "torch", "pillow"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+cricket-shot-analyzer = "cricket_shot_analyzer.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cricket_shot_analyzer = ["fonts/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

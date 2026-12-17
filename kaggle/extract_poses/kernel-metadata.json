@@ -1,0 +1,13 @@
+{
+  "id": "shafaymirza/cricket-shot-analyzer-poses",
+  "title": "cricket-shot-analyzer-poses",
+  "code_file": "extract.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["y231188pathak/cricshot"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

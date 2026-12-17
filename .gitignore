@@ -1,0 +1,13 @@
+.venv/
+notes/
+__pycache__/
+*.pyc
+data/
+runs/
+weights/
+*.pt
+*.egg-info/
+.pytest_cache/
+footage/
+kaggle/out/
+media/

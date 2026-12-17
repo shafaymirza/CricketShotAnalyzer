@@ -1,0 +1,1 @@
+{"id": "shafaymirza/cricket-shot-analyzer-ball", "title": "cricket-shot-analyzer-ball", "code_file": "train_ball.py", "language": "python", "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true, "dataset_sources": ["shafaymirza/cricket-shot-analyzer-ball-data"], "competition_sources": [], "kernel_sources": []}
