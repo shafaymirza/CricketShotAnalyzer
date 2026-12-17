@@ -65,7 +65,7 @@ Three net sessions from free stock footage, checked by eye, show how the whole p
 |---|---|---|
 | Nets 1, used while tuning the rules | 20 of 21 | 0 |
 | Nets 2, not used for tuning | 19 of 19 | 0 |
-| Nets 3, ball visible for only a few frames, used while tuning | 15 of about 23 | 0 |
+| Nets 3, ball visible for only a few frames, used while tuning | 15 of about 24 | 1, marked 0.8 s after the real shot |
 
 Every shot in Nets 1 and 2 is a pull. The model called 31 of those 39 a pull and the other 8 a hook, which is nearly the same movement against a higher ball. Nets 3 has no agreed labels, so its shot names are not scored.
 
